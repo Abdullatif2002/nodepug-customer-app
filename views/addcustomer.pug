@@ -1,0 +1,18 @@
+doctype html
+html
+  head
+    title Add customer
+  body
+    h1 New customer
+
+    form(action="/addcustomer" method="POST")
+      div
+        input(type="text" name="firstname" placeholder="First name" required)
+      div
+        input(type="text" name="lastname" placeholder="Last name" required)
+      div
+        input(type="email" name="email" placeholder="Email" required)
+      div
+        input(type="text" name="phone" placeholder="Phone" required)
+      div
+        input(type="submit" value="Add")

@@ -1,0 +1,22 @@
+doctype html
+html
+  head
+    title Customers
+  body
+    h1 Customers
+    a(href="/addcustomer") Add customer
+
+    table
+      thead
+        tr
+          th First name
+          th Last name
+          th Email
+          th Phone
+      tbody
+        each customer in customers
+          tr
+            td= customer.firstname
+            td= customer.lastname
+            td= customer.email
+            td= customer.phone
